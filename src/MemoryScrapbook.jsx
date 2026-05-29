@@ -4,7 +4,11 @@ import { Plus, X, Heart, MapPin, Calendar, Camera, Sparkles, BookOpen } from "lu
 import GRP from "./assets/GRP.jpeg";
 import HB from "./assets/HB.jpeg";
 import HD from "./assets/HD.jpeg";
+<<<<<<< HEAD
 import HK from "./assets/HK1.jpeg";
+=======
+import HK from "./assets/HK.jpeg";
+>>>>>>> 85bf355b3a836761071a6368bcbd7850baaed9ac
 import HH from "./assets/HH.jpeg";
 import MHK from "./assets/MHK.jpeg";
 import VHR from "./assets/VHR.jpeg";
